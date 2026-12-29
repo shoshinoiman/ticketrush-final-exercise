@@ -1,3 +1,6 @@
 node_modules/
 .DS_Store
 *.log
+
+# מפתחות סודיים - לא נכנסים למאגר
+js/config.js
